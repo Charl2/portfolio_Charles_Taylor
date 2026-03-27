@@ -63,6 +63,20 @@
       letter-spacing: -0.01em;
     }
 
+    /* Centre stats under photo */
+    .hero-right { align-items: center; }
+    .hero-stats { grid-template-columns: repeat(2, 1fr); max-width: 260px; }
+
+    /* NDA project cards */
+    .nda-card { cursor: default; }
+    .nda-card:hover { transform: none !important; }
+    .nda-card .project-card-arrow { display: none; }
+    .project-card-nda { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-light); margin-top: 6px; display: flex; align-items: center; gap: 6px; }
+    .project-card-nda::before { content: ''; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--ink-light); }
+    /* NDA featured cards */
+    .featured-card--nda { cursor: default; }
+    .featured-card--nda:hover { transform: none; box-shadow: none; border-color: var(--line); }
+
     /* Fallback solid color cards (for automation projects) */
     .card-solid {
       width: 100%; height: 100%;
@@ -144,10 +158,6 @@
             <div class="stat-label">Projects</div>
           </div>
           <div class="stat-item">
-            <div class="stat-num">1.4M$</div>
-            <div class="stat-label">Contract TCV</div>
-          </div>
-          <div class="stat-item">
             <div class="stat-num">500K+</div>
             <div class="stat-label">Users Reached</div>
           </div>
@@ -164,50 +174,23 @@
   <section class="featured-clients">
     <div class="container">
       <div class="featured-label">Featured work for</div>
-      <div class="featured-grid">
-        <a href="projects/nhl.html" class="featured-card">
-          <div class="featured-card-logo">
-            <img src="../Brand_assets/Logos/NHL Logo.avif" alt="NHL" />
-          </div>
-          <div class="featured-card-info">
-            <span class="featured-card-tag">3D / XR</span>
-            <span class="featured-card-name">NHL</span>
-          </div>
-        </a>
+      <div class="featured-grid" style="grid-template-columns: repeat(auto-fit, minmax(160px, 200px)); justify-content: center;">
         <a href="projects/psg.html" class="featured-card">
           <div class="featured-card-logo">
-            <img src="../Brand_assets/Logos/Apple Logo.avif" alt="Apple" />
+            <img src="../Brand_assets/Logos/PSG Logo.avif" alt="PSG" />
           </div>
           <div class="featured-card-info">
             <span class="featured-card-tag">3D / XR</span>
-            <span class="featured-card-name">Apple</span>
+            <span class="featured-card-name">PSG</span>
           </div>
         </a>
-        <a href="projects/psg.html" class="featured-card">
+        <a href="projects/v2x.html" class="featured-card">
           <div class="featured-card-logo">
-            <img src="../Brand_assets/Logos/Google logo.avif" alt="Google" />
+            <img src="../Brand_assets/Logos/Renault logo.avif" alt="Renault" />
           </div>
           <div class="featured-card-info">
-            <span class="featured-card-tag">3D / XR</span>
-            <span class="featured-card-name">Google</span>
-          </div>
-        </a>
-        <a href="projects/nhl.html" class="featured-card">
-          <div class="featured-card-logo">
-            <img src="../Brand_assets/Logos/Samsung Logo.avif" alt="Samsung" />
-          </div>
-          <div class="featured-card-info">
-            <span class="featured-card-tag">3D / XR</span>
-            <span class="featured-card-name">Samsung</span>
-          </div>
-        </a>
-        <a href="projects/usopen.html" class="featured-card">
-          <div class="featured-card-logo">
-            <img src="../Brand_assets/Logos/Us Open logo.avif" alt="US Open" />
-          </div>
-          <div class="featured-card-info">
-            <span class="featured-card-tag">3D / XR</span>
-            <span class="featured-card-name">US Open</span>
+            <span class="featured-card-tag">UX Research</span>
+            <span class="featured-card-name">Renault</span>
           </div>
         </a>
       </div>
@@ -220,13 +203,10 @@
     <div class="logo-track">
       <!-- Set 1 -->
       <div class="logo-set">
-        <div class="logo-item"><img src="../Brand_assets/Logos/NHL Logo.avif" alt="NHL" /></div>
-        <div class="logo-item"><img src="../Brand_assets/Logos/Apple Logo.avif" alt="Apple" /></div>
         <div class="logo-item"><img src="../Brand_assets/Logos/Google logo.avif" alt="Google" /></div>
         <div class="logo-item"><img src="../Brand_assets/Logos/PSG Logo.avif" alt="PSG" /></div>
         <div class="logo-item"><img src="../Brand_assets/Logos/IBM Logo.avif" alt="IBM" /></div>
         <div class="logo-item"><img src="../Brand_assets/Logos/Renault logo.avif" alt="Renault" /></div>
-        <div class="logo-item"><img src="../Brand_assets/Logos/Vodafone Logo.avif" alt="Vodafone" /></div>
         <div class="logo-item"><img src="../Brand_assets/Logos/ESPN Logo.avif" alt="ESPN" /></div>
         <div class="logo-item"><img src="../Brand_assets/Logos/Samsung Logo.avif" alt="Samsung" /></div>
         <div class="logo-item"><img src="../Brand_assets/Logos/Atos Logo.avif" alt="Atos" /></div>
@@ -234,18 +214,14 @@
         <div class="logo-item"><img src="../Brand_assets/Logos/Orange logo.avif" alt="Orange" /></div>
         <div class="logo-item"><img src="../Brand_assets/Logos/Eye Net Logo.avif" alt="Eye-Net" /></div>
         <div class="logo-item"><img src="../Brand_assets/Logos/Software république logo.avif" alt="Software République" /></div>
-        <div class="logo-item"><img src="../Brand_assets/Logos/Us Open logo.avif" alt="US Open" /></div>
         <div class="logo-item"><img src="../Brand_assets/Logos/Le Lab TBM Mouv! Logo.avif" alt="TBM" /></div>
       </div>
       <!-- Set 2 — duplicate for seamless loop -->
       <div class="logo-set">
-        <div class="logo-item"><img src="../Brand_assets/Logos/NHL Logo.avif" alt="NHL" /></div>
-        <div class="logo-item"><img src="../Brand_assets/Logos/Apple Logo.avif" alt="Apple" /></div>
         <div class="logo-item"><img src="../Brand_assets/Logos/Google logo.avif" alt="Google" /></div>
         <div class="logo-item"><img src="../Brand_assets/Logos/PSG Logo.avif" alt="PSG" /></div>
         <div class="logo-item"><img src="../Brand_assets/Logos/IBM Logo.avif" alt="IBM" /></div>
         <div class="logo-item"><img src="../Brand_assets/Logos/Renault logo.avif" alt="Renault" /></div>
-        <div class="logo-item"><img src="../Brand_assets/Logos/Vodafone Logo.avif" alt="Vodafone" /></div>
         <div class="logo-item"><img src="../Brand_assets/Logos/ESPN Logo.avif" alt="ESPN" /></div>
         <div class="logo-item"><img src="../Brand_assets/Logos/Samsung Logo.avif" alt="Samsung" /></div>
         <div class="logo-item"><img src="../Brand_assets/Logos/Atos Logo.avif" alt="Atos" /></div>
@@ -253,7 +229,6 @@
         <div class="logo-item"><img src="../Brand_assets/Logos/Orange logo.avif" alt="Orange" /></div>
         <div class="logo-item"><img src="../Brand_assets/Logos/Eye Net Logo.avif" alt="Eye-Net" /></div>
         <div class="logo-item"><img src="../Brand_assets/Logos/Software république logo.avif" alt="Software République" /></div>
-        <div class="logo-item"><img src="../Brand_assets/Logos/Us Open logo.avif" alt="US Open" /></div>
         <div class="logo-item"><img src="../Brand_assets/Logos/Le Lab TBM Mouv! Logo.avif" alt="TBM" /></div>
       </div>
     </div>
@@ -328,32 +303,9 @@
       </div>
       <div class="projects-grid">
 
-        <!-- NHL XR — large -->
-        <a href="projects/nhl.html" class="project-card card--large reveal">
-          <div class="project-card-inner">
-            <div class="pcard-img-wrap">
-              <img src="../Brand_assets/My current portfolio/NHL Page/First Picture.png"
-                   alt="NHL XR Experience" loading="lazy" />
-              <div class="pcard-gradient"></div>
-              <div class="pcard-overlay-title">
-                <span>3D / XR · 2025</span>
-                <strong>NHL Rediscovered in 3D</strong>
-              </div>
-            </div>
-          </div>
-          <div class="project-card-body">
-            <div class="project-card-meta">
-              <span class="card-category">3D / XR</span>
-              <span class="card-year">2025</span>
-            </div>
-            <div class="project-card-title">NHL — Rediscovered in 3D</div>
-            <div class="project-card-role">3D/XR Product Manager · Immersiv.io</div>
-            <div class="project-card-arrow">→</div>
-          </div>
-        </a>
 
-        <!-- PSG XR — small -->
-        <a href="projects/psg.html" class="project-card card--small reveal reveal-delay-2">
+        <!-- PSG XR — full width -->
+        <a href="projects/psg.html" class="project-card card--large reveal" style="grid-column: span 12;">
           <div class="project-card-inner">
             <div class="pcard-img-wrap">
               <img src="../Brand_assets/My current portfolio/PSG XR Page/2nd pic PSG XR.avif"
@@ -376,53 +328,6 @@
           </div>
         </a>
 
-        <!-- US Open — medium -->
-        <a href="projects/usopen.html" class="project-card card--medium reveal reveal-delay-1">
-          <div class="project-card-inner">
-            <div class="pcard-img-wrap">
-              <img src="../Brand_assets/My current portfolio/US Open Page/US Open 1st Picture.avif"
-                   alt="US Open VR Experience" loading="lazy" />
-              <div class="pcard-gradient"></div>
-              <div class="pcard-overlay-title">
-                <span>3D / XR · 2025</span>
-                <strong>360° US Open VR Experience</strong>
-              </div>
-            </div>
-          </div>
-          <div class="project-card-body">
-            <div class="project-card-meta">
-              <span class="card-category">3D / XR</span>
-              <span class="card-year">2025</span>
-            </div>
-            <div class="project-card-title">360° US Open VR Experience</div>
-            <div class="project-card-role">3D/XR Product Manager · Immersiv.io</div>
-            <div class="project-card-arrow">→</div>
-          </div>
-        </a>
-
-        <!-- Vodafone — medium -->
-        <a href="projects/vodafone.html" class="project-card card--medium reveal reveal-delay-2">
-          <div class="project-card-inner">
-            <div class="pcard-img-wrap">
-              <img src="../Brand_assets/My current portfolio/Vodafone 5G AR Stadium/Experience overview Vodafone 5G AR Stadium App 4th Square Pic and cover pic.avif"
-                   alt="Vodafone 5G AR Stadium" loading="lazy" />
-              <div class="pcard-gradient"></div>
-              <div class="pcard-overlay-title">
-                <span>3D / XR · 2025</span>
-                <strong>Vodafone 5G AR Stadium</strong>
-              </div>
-            </div>
-          </div>
-          <div class="project-card-body">
-            <div class="project-card-meta">
-              <span class="card-category">3D / XR</span>
-              <span class="card-year">2025</span>
-            </div>
-            <div class="project-card-title">Vodafone 5G AR Stadium</div>
-            <div class="project-card-role">3D/XR Product Manager · Immersiv.io</div>
-            <div class="project-card-arrow">→</div>
-          </div>
-        </a>
 
       </div>
     </div>
